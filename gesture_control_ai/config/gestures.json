@@ -1,0 +1,111 @@
+{
+    "gestures": {
+        "thumbs_up": {
+            "display_name": "thumbs up",
+            "action_type": "launch_app",
+            "action_value": "chrome",
+            "enabled": true
+        },
+        "peace_sign": {
+            "display_name": "Peace Sign",
+            "action_type": "launch_app",
+            "action_value": "steam",
+            "enabled": true
+        },
+        "three_fingers": {
+            "display_name": "Three Fingers",
+            "action_type": "launch_app",
+            "action_value": "notepad",
+            "enabled": true
+        },
+        "open_palm": {
+            "display_name": "Open Palm",
+            "action_type": "launch_app",
+            "action_value": "explorer",
+            "enabled": true
+        },
+        "closed_fist": {
+            "display_name": "Closed Fist",
+            "action_type": "system",
+            "action_value": "show_desktop",
+            "enabled": true
+        },
+        "wave_right": {
+            "display_name": "Wave Right",
+            "action_type": "system",
+            "action_value": "next_desktop",
+            "enabled": true
+        },
+        "wave_left": {
+            "display_name": "Wave Left",
+            "action_type": "system",
+            "action_value": "prev_desktop",
+            "enabled": true
+        },
+        "pinch": {
+            "display_name": "Pinch",
+            "action_type": "mouse",
+            "action_value": "left_click",
+            "enabled": true
+        },
+        "pinch_hold": {
+            "display_name": "Pinch Hold",
+            "action_type": "mouse",
+            "action_value": "drag",
+            "enabled": true
+        },
+        "index_finger": {
+            "display_name": "Index Finger Only",
+            "action_type": "mouse",
+            "action_value": "move_cursor",
+            "enabled": true
+        }
+    },
+    "applications": {
+        "chrome": {
+            "display_name": "Google Chrome",
+            "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+            "alt_paths": [
+                "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe"
+            ]
+        },
+        "steam": {
+            "display_name": "Steam",
+            "path": "C:\\Program Files (x86)\\Steam\\steam.exe",
+            "alt_paths": [
+                "C:\\Program Files\\Steam\\steam.exe"
+            ]
+        },
+        "explorer": {
+            "display_name": "File Explorer",
+            "path": "explorer.exe",
+            "alt_paths": []
+        },
+        "vscode": {
+            "display_name": "VS Code",
+            "path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+            "alt_paths": []
+        },
+        "notepad": {
+            "display_name": "Notepad",
+            "path": "notepad.exe",
+            "alt_paths": []
+        },
+        "calculator": {
+            "display_name": "Calculator",
+            "path": "calc.exe",
+            "alt_paths": []
+        }
+    },
+    "settings": {
+        "cooldown_seconds": 10,
+        "camera_index": 0,
+        "voice_enabled": true,
+        "voice_rate": 150,
+        "mouse_sensitivity": 1.0,
+        "smoothing_factor": 0.3,
+        "stability_frames": 10,
+        "detection_confidence": 0.5,
+        "tracking_confidence": 1.0
+    }
+}

@@ -1,0 +1,728 @@
+[2026-06-01 19:45:09] [INFO] [__main__] ============================================================
+[2026-06-01 19:45:09] [INFO] [__main__] Gesture Control AI v1.0.0 Starting...
+[2026-06-01 19:45:09] [INFO] [__main__] Python: 3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]
+[2026-06-01 19:45:09] [INFO] [__main__] Platform: win32
+[2026-06-01 19:45:09] [INFO] [__main__] ============================================================
+[2026-06-01 19:45:10] [INFO] [__main__] OpenCV: 4.13.0
+[2026-06-01 19:45:16] [INFO] [__main__] MediaPipe: 0.10.35
+[2026-06-01 19:45:16] [INFO] [__main__] CustomTkinter loaded
+[2026-06-01 19:45:17] [INFO] [__main__] PyAutoGUI loaded
+[2026-06-01 19:45:17] [INFO] [__main__] Starting GUI...
+[2026-06-01 19:45:17] [INFO] [ui.app] Config loaded from E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 19:45:17] [INFO] [actions.app_launcher] AppLauncher initialized with 9 apps configured
+[2026-06-01 19:45:17] [INFO] [actions.system_control] SystemControl initialized
+[2026-06-01 19:45:17] [INFO] [actions.mouse_control] MouseControl initialized: sensitivity=1.0, smoothing=0.30, screen=1366x768
+[2026-06-01 19:45:17] [INFO] [ui.app] Voice thread started
+[2026-06-01 19:45:17] [INFO] [comtypes.client._code_cache] Could not import comtypes.gen, trying to create it.
+[2026-06-01 19:45:17] [INFO] [comtypes.client._code_cache] Created comtypes.gen directory: 'C:\Users\ASUS\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\comtypes\gen'
+[2026-06-01 19:45:17] [INFO] [comtypes.client._code_cache] Writing __init__.py file: 'C:\Users\ASUS\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\comtypes\gen\__init__.py'
+[2026-06-01 19:45:17] [INFO] [comtypes.client._code_cache] Using writeable comtypes cache directory: 'C:\Users\ASUS\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\comtypes\gen'
+[2026-06-01 19:45:17] [INFO] [comtypes.client._generate] Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+[2026-06-01 19:45:17] [INFO] [comtypes.client._generate] # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+[2026-06-01 19:45:18] [INFO] [comtypes.client._generate] # Generating comtypes.gen.SpeechLib
+[2026-06-01 19:45:18] [INFO] [comtypes.client._generate] Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+[2026-06-01 19:45:18] [INFO] [comtypes.client._generate] # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+[2026-06-01 19:45:18] [INFO] [comtypes.client._generate] # Generating comtypes.gen.stdole
+[2026-06-01 19:45:18] [INFO] [ui.dashboard] DashboardFrame initialized
+[2026-06-01 19:45:19] [INFO] [ui.gesture_manager] GestureManagerFrame initialized
+[2026-06-01 19:45:19] [INFO] [ui.app_manager] AppManagerFrame initialized
+[2026-06-01 19:45:20] [INFO] [ui.settings] SettingsFrame initialized
+[2026-06-01 19:45:20] [INFO] [ui.app] GestureControlApp initialized
+[2026-06-01 19:46:21] [INFO] [ui.app] Application closing...
+[2026-06-01 19:46:22] [INFO] [ui.app] Camera stopped
+[2026-06-01 19:46:22] [INFO] [ui.app] Config saved to E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 19:46:22] [INFO] [__main__] Application closed
+[2026-06-01 19:46:22] [INFO] [__main__] ============================================================
+[2026-06-01 19:49:32] [INFO] [__main__] ============================================================
+[2026-06-01 19:49:32] [INFO] [__main__] Gesture Control AI v1.0.0 Starting...
+[2026-06-01 19:49:32] [INFO] [__main__] Python: 3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]
+[2026-06-01 19:49:32] [INFO] [__main__] Platform: win32
+[2026-06-01 19:49:32] [INFO] [__main__] ============================================================
+[2026-06-01 19:49:32] [INFO] [__main__] OpenCV: 4.13.0
+[2026-06-01 19:49:33] [INFO] [__main__] MediaPipe: 0.10.35
+[2026-06-01 19:49:33] [INFO] [__main__] MediaPipe Tasks API: OK
+[2026-06-01 19:49:33] [INFO] [vision.hand_tracker] Downloading hand_landmarker.task model...
+[2026-06-01 19:49:34] [INFO] [vision.hand_tracker] Model downloaded successfully to E:\hand tracking\gesture_control_ai\assets\hand_landmarker.task
+[2026-06-01 19:49:34] [INFO] [__main__] CustomTkinter loaded
+[2026-06-01 19:49:34] [INFO] [__main__] PyAutoGUI loaded
+[2026-06-01 19:49:34] [INFO] [__main__] Starting GUI...
+[2026-06-01 19:49:35] [INFO] [ui.app] Config loaded from E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 19:49:35] [INFO] [actions.app_launcher] AppLauncher initialized with 9 apps configured
+[2026-06-01 19:49:35] [INFO] [actions.system_control] SystemControl initialized
+[2026-06-01 19:49:35] [INFO] [actions.mouse_control] MouseControl initialized: sensitivity=1.0, smoothing=0.30, screen=1366x768
+[2026-06-01 19:49:35] [INFO] [ui.app] Voice thread started
+[2026-06-01 19:49:35] [INFO] [comtypes.client._code_cache] Imported existing <module 'comtypes.gen' from 'C:\\Users\\ASUS\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+[2026-06-01 19:49:35] [INFO] [comtypes.client._code_cache] Using writeable comtypes cache directory: 'C:\Users\ASUS\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\comtypes\gen'
+[2026-06-01 19:49:35] [INFO] [ui.dashboard] DashboardFrame initialized
+[2026-06-01 19:49:36] [INFO] [ui.gesture_manager] GestureManagerFrame initialized
+[2026-06-01 19:49:37] [INFO] [ui.app_manager] AppManagerFrame initialized
+[2026-06-01 19:49:37] [INFO] [ui.settings] SettingsFrame initialized
+[2026-06-01 19:49:37] [INFO] [ui.app] GestureControlApp initialized
+[2026-06-01 19:49:47] [INFO] [vision.hand_tracker] HandTracker initialized: max_hands=2, det_conf=0.70, track_conf=0.60
+[2026-06-01 19:49:47] [INFO] [vision.gesture_classifier] GestureClassifier initialized
+[2026-06-01 19:49:47] [INFO] [vision.gesture_detector] GestureDetector initialized: stability_frames=3
+[2026-06-01 19:49:47] [INFO] [ui.app] Camera loop started
+[2026-06-01 19:49:47] [INFO] [ui.app] Camera started (index=0)
+[2026-06-01 19:49:59] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 19:49:59] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 19:50:04] [INFO] [actions.system_control] Jendela aktif ditutup (Alt+F4)
+[2026-06-01 19:50:04] [INFO] [ui.app] Application closing...
+[2026-06-01 19:50:06] [INFO] [vision.hand_tracker] HandTracker released
+[2026-06-01 19:50:06] [INFO] [ui.app] Camera stopped
+[2026-06-01 19:50:06] [INFO] [ui.app] Config saved to E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 19:50:06] [INFO] [__main__] Application closed
+[2026-06-01 19:50:06] [INFO] [__main__] ============================================================
+[2026-06-01 19:50:12] [INFO] [__main__] ============================================================
+[2026-06-01 19:50:12] [INFO] [__main__] Gesture Control AI v1.0.0 Starting...
+[2026-06-01 19:50:12] [INFO] [__main__] Python: 3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]
+[2026-06-01 19:50:12] [INFO] [__main__] Platform: win32
+[2026-06-01 19:50:12] [INFO] [__main__] ============================================================
+[2026-06-01 19:50:12] [INFO] [__main__] OpenCV: 4.13.0
+[2026-06-01 19:50:13] [INFO] [__main__] MediaPipe: 0.10.35
+[2026-06-01 19:50:13] [INFO] [__main__] MediaPipe Tasks API: OK
+[2026-06-01 19:50:13] [INFO] [__main__] CustomTkinter loaded
+[2026-06-01 19:50:13] [INFO] [__main__] PyAutoGUI loaded
+[2026-06-01 19:50:13] [INFO] [__main__] Starting GUI...
+[2026-06-01 19:50:13] [INFO] [ui.app] Config loaded from E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 19:50:13] [INFO] [actions.app_launcher] AppLauncher initialized with 9 apps configured
+[2026-06-01 19:50:13] [INFO] [actions.system_control] SystemControl initialized
+[2026-06-01 19:50:13] [INFO] [actions.mouse_control] MouseControl initialized: sensitivity=1.0, smoothing=0.30, screen=1366x768
+[2026-06-01 19:50:13] [INFO] [ui.app] Voice thread started
+[2026-06-01 19:50:13] [INFO] [comtypes.client._code_cache] Imported existing <module 'comtypes.gen' from 'C:\\Users\\ASUS\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+[2026-06-01 19:50:13] [INFO] [comtypes.client._code_cache] Using writeable comtypes cache directory: 'C:\Users\ASUS\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\comtypes\gen'
+[2026-06-01 19:50:14] [INFO] [ui.dashboard] DashboardFrame initialized
+[2026-06-01 19:50:15] [INFO] [ui.gesture_manager] GestureManagerFrame initialized
+[2026-06-01 19:50:15] [INFO] [ui.app_manager] AppManagerFrame initialized
+[2026-06-01 19:50:16] [INFO] [ui.settings] SettingsFrame initialized
+[2026-06-01 19:50:16] [INFO] [ui.app] GestureControlApp initialized
+[2026-06-01 19:50:46] [INFO] [vision.hand_tracker] HandTracker initialized: max_hands=2, det_conf=0.70, track_conf=0.80
+[2026-06-01 19:50:46] [INFO] [vision.gesture_classifier] GestureClassifier initialized
+[2026-06-01 19:50:46] [INFO] [vision.gesture_detector] GestureDetector initialized: stability_frames=3
+[2026-06-01 19:50:46] [INFO] [ui.app] Camera loop started
+[2026-06-01 19:50:46] [INFO] [ui.app] Camera started (index=0)
+[2026-06-01 19:50:50] [INFO] [actions.mouse_control] Klik kiri dilakukan
+[2026-06-01 19:50:50] [INFO] [ui.app] [GESTURE] Pinch → Klik kiri dilakukan
+[2026-06-01 19:50:51] [INFO] [actions.mouse_control] Drag dimulai
+[2026-06-01 19:50:55] [INFO] [actions.mouse_control] Drag selesai
+[2026-06-01 19:51:03] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 19:51:03] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 19:51:04] [INFO] [actions.mouse_control] Klik kiri dilakukan
+[2026-06-01 19:51:04] [INFO] [ui.app] [GESTURE] Pinch → Klik kiri dilakukan
+[2026-06-01 19:51:05] [INFO] [ui.app] Application closing...
+[2026-06-01 19:51:05] [INFO] [actions.system_control] Jendela aktif ditutup (Alt+F4)
+[2026-06-01 19:51:07] [INFO] [vision.hand_tracker] HandTracker released
+[2026-06-01 19:51:07] [INFO] [ui.app] Camera stopped
+[2026-06-01 19:51:07] [INFO] [ui.app] Config saved to E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 19:51:07] [INFO] [__main__] Application closed
+[2026-06-01 19:51:07] [INFO] [__main__] ============================================================
+[2026-06-01 19:53:29] [INFO] [__main__] ============================================================
+[2026-06-01 19:53:29] [INFO] [__main__] Gesture Control AI v1.0.0 Starting...
+[2026-06-01 19:53:29] [INFO] [__main__] Python: 3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]
+[2026-06-01 19:53:29] [INFO] [__main__] Platform: win32
+[2026-06-01 19:53:29] [INFO] [__main__] ============================================================
+[2026-06-01 19:53:29] [INFO] [__main__] OpenCV: 4.13.0
+[2026-06-01 19:53:30] [INFO] [__main__] MediaPipe: 0.10.35
+[2026-06-01 19:53:30] [INFO] [__main__] MediaPipe Tasks API: OK
+[2026-06-01 19:53:30] [INFO] [__main__] CustomTkinter loaded
+[2026-06-01 19:53:30] [INFO] [__main__] PyAutoGUI loaded
+[2026-06-01 19:53:30] [INFO] [__main__] Starting GUI...
+[2026-06-01 19:53:30] [INFO] [ui.app] Config loaded from E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 19:53:30] [INFO] [actions.app_launcher] AppLauncher initialized with 9 apps configured
+[2026-06-01 19:53:30] [INFO] [actions.system_control] SystemControl initialized
+[2026-06-01 19:53:30] [INFO] [actions.mouse_control] MouseControl initialized: sensitivity=1.0, smoothing=0.30, screen=1366x768
+[2026-06-01 19:53:30] [INFO] [ui.app] Voice thread started
+[2026-06-01 19:53:30] [INFO] [comtypes.client._code_cache] Imported existing <module 'comtypes.gen' from 'C:\\Users\\ASUS\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+[2026-06-01 19:53:30] [INFO] [comtypes.client._code_cache] Using writeable comtypes cache directory: 'C:\Users\ASUS\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\comtypes\gen'
+[2026-06-01 19:53:31] [INFO] [ui.dashboard] DashboardFrame initialized
+[2026-06-01 19:53:31] [INFO] [ui.gesture_manager] GestureManagerFrame initialized
+[2026-06-01 19:53:32] [INFO] [ui.app_manager] AppManagerFrame initialized
+[2026-06-01 19:53:32] [INFO] [ui.settings] SettingsFrame initialized
+[2026-06-01 19:53:32] [INFO] [ui.app] GestureControlApp initialized
+[2026-06-01 19:53:38] [INFO] [vision.hand_tracker] HandTracker initialized: max_hands=2, det_conf=0.70, track_conf=0.80
+[2026-06-01 19:53:38] [INFO] [vision.gesture_classifier] GestureClassifier initialized
+[2026-06-01 19:53:38] [INFO] [vision.gesture_detector] GestureDetector initialized: stability_frames=3
+[2026-06-01 19:53:38] [INFO] [ui.app] Camera loop started
+[2026-06-01 19:53:38] [INFO] [ui.app] Camera started (index=0)
+[2026-06-01 19:53:45] [INFO] [actions.system_control] Berpindah ke desktop berikutnya
+[2026-06-01 19:53:45] [INFO] [ui.app] [GESTURE] Wave Right → Berpindah ke desktop berikutnya
+[2026-06-01 19:53:47] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 19:53:47] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 19:53:49] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:53:54] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 19:53:54] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 19:53:55] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:53:55] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:53:55] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:53:56] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:53:56] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:53:56] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:53:56] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:53:56] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:53:56] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:53:56] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:53:56] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:53:57] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:53:57] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:53:57] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:54:00] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 19:54:00] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 19:54:01] [INFO] [actions.system_control] Berpindah ke desktop berikutnya
+[2026-06-01 19:54:01] [INFO] [ui.app] [GESTURE] Wave Right → Berpindah ke desktop berikutnya
+[2026-06-01 19:54:11] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 19:54:11] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 19:54:14] [INFO] [actions.app_launcher] Attempting to launch: steam
+[2026-06-01 19:54:14] [INFO] [actions.app_launcher] Steam berhasil diluncurkan
+[2026-06-01 19:54:28] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 19:54:28] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 19:54:35] [INFO] [actions.system_control] Berpindah ke desktop berikutnya
+[2026-06-01 19:54:35] [INFO] [ui.app] [GESTURE] Wave Right → Berpindah ke desktop berikutnya
+[2026-06-01 19:54:53] [INFO] [actions.mouse_control] Klik kiri dilakukan
+[2026-06-01 19:54:53] [INFO] [ui.app] [GESTURE] Pinch → Klik kiri dilakukan
+[2026-06-01 19:54:59] [INFO] [actions.system_control] Berpindah ke desktop berikutnya
+[2026-06-01 19:54:59] [INFO] [ui.app] [GESTURE] Wave Right → Berpindah ke desktop berikutnya
+[2026-06-01 19:55:00] [INFO] [actions.app_launcher] Attempting to launch: explorer
+[2026-06-01 19:55:00] [INFO] [actions.app_launcher] Explorer berhasil diluncurkan
+[2026-06-01 19:55:00] [INFO] [ui.app] [GESTURE] Open Palm → Explorer berhasil diluncurkan
+[2026-06-01 19:55:33] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 19:55:33] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 19:55:38] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:55:38] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 19:55:38] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 19:55:39] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:55:40] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:55:40] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:55:42] [INFO] [actions.system_control] Berpindah ke desktop berikutnya
+[2026-06-01 19:55:42] [INFO] [ui.app] [GESTURE] Wave Right → Berpindah ke desktop berikutnya
+[2026-06-01 19:55:46] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 19:55:46] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 19:55:48] [INFO] [actions.system_control] Berpindah ke desktop berikutnya
+[2026-06-01 19:55:48] [INFO] [ui.app] [GESTURE] Wave Right → Berpindah ke desktop berikutnya
+[2026-06-01 19:55:49] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 19:55:49] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 19:55:49] [INFO] [ui.app] [GESTURE] Thumbs Up → Google Chrome berhasil diluncurkan
+[2026-06-01 19:55:57] [INFO] [actions.mouse_control] Klik kiri dilakukan
+[2026-06-01 19:55:57] [INFO] [ui.app] [GESTURE] Pinch → Klik kiri dilakukan
+[2026-06-01 19:55:57] [INFO] [actions.mouse_control] Drag dimulai
+[2026-06-01 19:55:58] [INFO] [actions.mouse_control] Drag selesai
+[2026-06-01 19:55:59] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 19:55:59] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 19:55:59] [INFO] [ui.app] [GESTURE] Thumbs Up → Google Chrome berhasil diluncurkan
+[2026-06-01 19:56:07] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 19:56:07] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 19:56:09] [INFO] [actions.system_control] Berpindah ke desktop berikutnya
+[2026-06-01 19:56:09] [INFO] [ui.app] [GESTURE] Wave Right → Berpindah ke desktop berikutnya
+[2026-06-01 19:56:19] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 19:56:19] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 19:56:21] [INFO] [actions.system_control] Berpindah ke desktop berikutnya
+[2026-06-01 19:56:21] [INFO] [ui.app] [GESTURE] Wave Right → Berpindah ke desktop berikutnya
+[2026-06-01 19:56:23] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 19:56:23] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 19:56:24] [INFO] [actions.app_launcher] Attempting to launch: steam
+[2026-06-01 19:56:24] [INFO] [actions.app_launcher] Steam berhasil diluncurkan
+[2026-06-01 19:56:24] [INFO] [ui.app] [GESTURE] Peace Sign → Steam berhasil diluncurkan
+[2026-06-01 19:56:24] [INFO] [actions.system_control] Berpindah ke desktop berikutnya
+[2026-06-01 19:56:24] [INFO] [ui.app] [GESTURE] Wave Right → Berpindah ke desktop berikutnya
+[2026-06-01 19:56:27] [INFO] [actions.system_control] Berpindah ke desktop berikutnya
+[2026-06-01 19:56:28] [INFO] [ui.app] [GESTURE] Wave Right → Berpindah ke desktop berikutnya
+[2026-06-01 19:56:28] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 19:56:28] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 19:56:28] [INFO] [ui.app] [GESTURE] Thumbs Up → Google Chrome berhasil diluncurkan
+[2026-06-01 19:56:35] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 19:56:35] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 19:56:35] [INFO] [ui.app] [GESTURE] Thumbs Up → Google Chrome berhasil diluncurkan
+[2026-06-01 19:56:42] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 19:56:42] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 19:56:43] [INFO] [actions.system_control] Jendela 'Edit: Thumbs Up' ditutup (Alt+F4)
+[2026-06-01 19:56:43] [INFO] [ui.app] [GESTURE] Closed Fist → Jendela 'Edit: Thumbs Up' ditutup (Alt+F4)
+[2026-06-01 19:56:44] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 19:56:44] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 19:56:44] [INFO] [ui.app] [GESTURE] Thumbs Up → Google Chrome berhasil diluncurkan
+[2026-06-01 19:56:50] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 19:56:50] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 19:56:50] [INFO] [ui.app] [GESTURE] Thumbs Up → Google Chrome berhasil diluncurkan
+[2026-06-01 19:56:54] [INFO] [actions.system_control] Jendela 'Edit: Thumbs Up' ditutup (Alt+F4)
+[2026-06-01 19:56:54] [INFO] [ui.app] [GESTURE] Closed Fist → Jendela 'Edit: Thumbs Up' ditutup (Alt+F4)
+[2026-06-01 19:56:57] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:57] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:58] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:58] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:58] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:58] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:58] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:58] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:58] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:58] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:59] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:59] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:59] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:59] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:59] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:59] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:59] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:56:59] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:57:00] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:57:00] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:57:00] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:57:00] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:57:00] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:57:00] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:57:00] [WARNING] [actions.system_control] Tidak bisa menutup Gesture Control sendiri — diabaikan
+[2026-06-01 19:57:01] [INFO] [actions.system_control] Berpindah ke desktop berikutnya
+[2026-06-01 19:57:01] [INFO] [ui.app] [GESTURE] Wave Right → Berpindah ke desktop berikutnya
+[2026-06-01 19:57:04] [INFO] [actions.mouse_control] Klik kiri dilakukan
+[2026-06-01 19:57:04] [INFO] [ui.app] [GESTURE] Pinch → Klik kiri dilakukan
+[2026-06-01 19:57:04] [INFO] [actions.mouse_control] Drag dimulai
+[2026-06-01 19:57:05] [INFO] [actions.mouse_control] Drag selesai
+[2026-06-01 19:57:07] [INFO] [actions.system_control] Berpindah ke desktop berikutnya
+[2026-06-01 19:57:07] [INFO] [ui.app] [GESTURE] Wave Right → Berpindah ke desktop berikutnya
+[2026-06-01 19:57:08] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 19:57:08] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 19:57:11] [INFO] [actions.app_launcher] Attempting to launch: steam
+[2026-06-01 19:57:11] [INFO] [actions.app_launcher] Steam berhasil diluncurkan
+[2026-06-01 19:57:11] [INFO] [ui.app] [GESTURE] Peace Sign → Steam berhasil diluncurkan
+[2026-06-01 19:57:12] [INFO] [actions.system_control] Berpindah ke desktop berikutnya
+[2026-06-01 19:57:12] [INFO] [ui.app] [GESTURE] Wave Right → Berpindah ke desktop berikutnya
+[2026-06-01 19:57:13] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 19:57:13] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 19:57:14] [INFO] [ui.app] Camera loop ended
+[2026-06-01 19:57:15] [INFO] [vision.hand_tracker] HandTracker released
+[2026-06-01 19:57:15] [INFO] [ui.app] Camera stopped
+[2026-06-01 19:57:16] [INFO] [ui.app] Application closing...
+[2026-06-01 19:57:16] [INFO] [ui.app] Camera stopped
+[2026-06-01 19:57:16] [INFO] [ui.app] Config saved to E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 19:57:16] [INFO] [__main__] Application closed
+[2026-06-01 19:57:16] [INFO] [__main__] ============================================================
+[2026-06-01 20:01:49] [INFO] [__main__] ============================================================
+[2026-06-01 20:01:49] [INFO] [__main__] Gesture Control AI v1.0.0 Starting...
+[2026-06-01 20:01:49] [INFO] [__main__] Python: 3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]
+[2026-06-01 20:01:49] [INFO] [__main__] Platform: win32
+[2026-06-01 20:01:49] [INFO] [__main__] ============================================================
+[2026-06-01 20:01:49] [INFO] [__main__] OpenCV: 4.13.0
+[2026-06-01 20:01:50] [INFO] [__main__] MediaPipe: 0.10.35
+[2026-06-01 20:01:51] [INFO] [__main__] MediaPipe Tasks API: OK
+[2026-06-01 20:01:51] [INFO] [__main__] CustomTkinter loaded
+[2026-06-01 20:01:51] [INFO] [__main__] PyAutoGUI loaded
+[2026-06-01 20:01:51] [INFO] [__main__] Starting GUI...
+[2026-06-01 20:01:51] [INFO] [ui.app] Config loaded from E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 20:01:51] [INFO] [actions.app_launcher] AppLauncher initialized with 6 apps configured
+[2026-06-01 20:01:51] [INFO] [actions.system_control] SystemControl initialized
+[2026-06-01 20:01:51] [INFO] [actions.mouse_control] MouseControl initialized: sensitivity=1.0, smoothing=0.30, screen=1366x768
+[2026-06-01 20:01:51] [INFO] [ui.app] Voice thread started
+[2026-06-01 20:01:52] [INFO] [comtypes.client._code_cache] Imported existing <module 'comtypes.gen' from 'C:\\Users\\ASUS\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+[2026-06-01 20:01:52] [INFO] [comtypes.client._code_cache] Using writeable comtypes cache directory: 'C:\Users\ASUS\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\comtypes\gen'
+[2026-06-01 20:01:52] [INFO] [ui.dashboard] DashboardFrame initialized
+[2026-06-01 20:01:53] [INFO] [ui.gesture_manager] GestureManagerFrame initialized
+[2026-06-01 20:01:53] [INFO] [ui.app_manager] AppManagerFrame initialized
+[2026-06-01 20:01:54] [INFO] [ui.settings] SettingsFrame initialized
+[2026-06-01 20:01:54] [INFO] [ui.app] GestureControlApp initialized
+[2026-06-01 20:01:58] [INFO] [vision.hand_tracker] HandTracker initialized: max_hands=2, det_conf=0.70, track_conf=0.60
+[2026-06-01 20:01:58] [INFO] [vision.gesture_classifier] GestureClassifier initialized
+[2026-06-01 20:01:58] [INFO] [vision.gesture_detector] GestureDetector initialized: stability_frames=5
+[2026-06-01 20:01:58] [INFO] [ui.app] Camera loop started
+[2026-06-01 20:01:58] [INFO] [ui.app] Camera started (index=0)
+[2026-06-01 20:03:16] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 20:03:16] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 20:03:16] [INFO] [ui.app] [GESTURE] Thumbs Up → Google Chrome berhasil diluncurkan
+[2026-06-01 20:03:24] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 20:03:24] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 20:03:24] [INFO] [ui.app] [GESTURE] Thumbs Up → Google Chrome berhasil diluncurkan
+[2026-06-01 20:03:58] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 20:03:58] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 20:03:58] [INFO] [ui.app] [GESTURE] Thumbs Up → Google Chrome berhasil diluncurkan
+[2026-06-01 20:04:10] [INFO] [ui.app] Config saved to E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 20:04:10] [INFO] [ui.gesture_manager] Gesture 'thumbs_up' updated
+[2026-06-01 20:04:28] [INFO] [ui.app] Config saved to E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 20:04:28] [INFO] [ui.gesture_manager] Gesture 'thumbs_up' updated
+[2026-06-01 20:04:41] [INFO] [ui.app] Config saved to E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 20:04:42] [INFO] [ui.gesture_manager] Gesture 'closed_fist' updated
+[2026-06-01 20:04:47] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 20:04:47] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 20:04:47] [INFO] [ui.app] [GESTURE] thumbs up → Google Chrome berhasil diluncurkan
+[2026-06-01 20:05:03] [INFO] [actions.app_launcher] Attempting to launch: steam
+[2026-06-01 20:05:03] [INFO] [actions.app_launcher] Steam berhasil diluncurkan
+[2026-06-01 20:05:03] [INFO] [ui.app] [GESTURE] Peace Sign → Steam berhasil diluncurkan
+[2026-06-01 20:05:13] [INFO] [actions.system_control] Desktop ditampilkan
+[2026-06-01 20:05:13] [INFO] [ui.app] [GESTURE] Closed Fist → Desktop ditampilkan
+[2026-06-01 20:05:27] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 20:05:27] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 20:05:27] [INFO] [ui.app] [GESTURE] thumbs up → Google Chrome berhasil diluncurkan
+[2026-06-01 20:05:39] [INFO] [ui.app] Application closing...
+[2026-06-01 20:05:39] [INFO] [ui.app] Camera loop ended
+[2026-06-01 20:05:39] [INFO] [vision.hand_tracker] HandTracker released
+[2026-06-01 20:05:39] [INFO] [ui.app] Camera stopped
+[2026-06-01 20:05:39] [INFO] [ui.app] Config saved to E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 20:05:39] [INFO] [__main__] Application closed
+[2026-06-01 20:05:39] [INFO] [__main__] ============================================================
+[2026-06-01 20:16:23] [INFO] [__main__] ============================================================
+[2026-06-01 20:16:23] [INFO] [__main__] Gesture Control AI v1.0.0 Starting...
+[2026-06-01 20:16:23] [INFO] [__main__] Python: 3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]
+[2026-06-01 20:16:23] [INFO] [__main__] Platform: win32
+[2026-06-01 20:16:23] [INFO] [__main__] ============================================================
+[2026-06-01 20:16:23] [INFO] [__main__] OpenCV: 4.13.0
+[2026-06-01 20:16:24] [INFO] [__main__] MediaPipe: 0.10.35
+[2026-06-01 20:16:24] [INFO] [__main__] MediaPipe Tasks API: OK
+[2026-06-01 20:16:24] [INFO] [__main__] CustomTkinter loaded
+[2026-06-01 20:16:24] [INFO] [__main__] PyAutoGUI loaded
+[2026-06-01 20:16:24] [INFO] [__main__] Starting GUI...
+[2026-06-01 20:16:24] [INFO] [ui.app] Config loaded from E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 20:16:24] [INFO] [actions.app_launcher] AppLauncher initialized with 6 apps configured
+[2026-06-01 20:16:24] [INFO] [actions.system_control] SystemControl initialized
+[2026-06-01 20:16:24] [INFO] [actions.mouse_control] MouseControl initialized: sensitivity=1.0, smoothing=0.30, screen=1366x768
+[2026-06-01 20:16:24] [INFO] [ui.app] Voice thread started
+[2026-06-01 20:16:24] [INFO] [comtypes.client._code_cache] Imported existing <module 'comtypes.gen' from 'C:\\Users\\ASUS\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+[2026-06-01 20:16:24] [INFO] [comtypes.client._code_cache] Using writeable comtypes cache directory: 'C:\Users\ASUS\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\comtypes\gen'
+[2026-06-01 20:16:25] [INFO] [ui.dashboard] DashboardFrame initialized
+[2026-06-01 20:16:25] [INFO] [ui.gesture_manager] GestureManagerFrame initialized
+[2026-06-01 20:16:26] [INFO] [ui.app_manager] AppManagerFrame initialized
+[2026-06-01 20:16:26] [INFO] [ui.settings] SettingsFrame initialized
+[2026-06-01 20:16:26] [INFO] [ui.app] GestureControlApp initialized
+[2026-06-01 20:16:33] [INFO] [vision.hand_tracker] HandTracker initialized: max_hands=2, det_conf=0.70, track_conf=0.60
+[2026-06-01 20:16:33] [INFO] [vision.gesture_classifier] GestureClassifier initialized
+[2026-06-01 20:16:33] [INFO] [vision.gesture_detector] GestureDetector initialized: stability_frames=5
+[2026-06-01 20:16:33] [INFO] [ui.app] Camera loop started
+[2026-06-01 20:16:33] [INFO] [ui.app] Camera started (index=0)
+[2026-06-01 20:16:46] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 20:16:46] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 20:16:46] [INFO] [ui.app] [GESTURE] thumbs up → Google Chrome berhasil diluncurkan
+[2026-06-01 20:16:54] [INFO] [actions.app_launcher] Attempting to launch: explorer
+[2026-06-01 20:16:54] [INFO] [actions.app_launcher] Explorer berhasil diluncurkan
+[2026-06-01 20:16:54] [INFO] [ui.app] [GESTURE] Open Palm → Explorer berhasil diluncurkan
+[2026-06-01 20:17:01] [INFO] [actions.app_launcher] Attempting to launch: explorer
+[2026-06-01 20:17:02] [INFO] [actions.app_launcher] Explorer berhasil diluncurkan
+[2026-06-01 20:17:02] [INFO] [ui.app] [GESTURE] Open Palm → Explorer berhasil diluncurkan
+[2026-06-01 20:17:11] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 20:17:11] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 20:17:11] [INFO] [ui.app] [GESTURE] thumbs up → Google Chrome berhasil diluncurkan
+[2026-06-01 20:17:18] [INFO] [actions.app_launcher] Attempting to launch: explorer
+[2026-06-01 20:17:18] [INFO] [actions.app_launcher] Explorer berhasil diluncurkan
+[2026-06-01 20:17:18] [INFO] [ui.app] [GESTURE] Open Palm → Explorer berhasil diluncurkan
+[2026-06-01 20:17:28] [INFO] [actions.app_launcher] Attempting to launch: explorer
+[2026-06-01 20:17:28] [INFO] [actions.app_launcher] Explorer berhasil diluncurkan
+[2026-06-01 20:17:28] [INFO] [ui.app] [GESTURE] Open Palm → Explorer berhasil diluncurkan
+[2026-06-01 20:17:31] [INFO] [actions.app_launcher] Attempting to launch: explorer
+[2026-06-01 20:17:31] [INFO] [actions.app_launcher] Explorer berhasil diluncurkan
+[2026-06-01 20:17:31] [INFO] [ui.app] [GESTURE] Open Palm → Explorer berhasil diluncurkan
+[2026-06-01 20:17:32] [INFO] [actions.mouse_control] Klik kiri dilakukan
+[2026-06-01 20:17:32] [INFO] [ui.app] [GESTURE] Pinch → Klik kiri dilakukan
+[2026-06-01 20:17:35] [INFO] [actions.mouse_control] Drag dimulai
+[2026-06-01 20:17:35] [INFO] [actions.mouse_control] Drag selesai
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:33] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:34] [INFO] [vision.gesture_detector] GestureDetector config updated
+[2026-06-01 20:18:36] [INFO] [ui.app] Config saved to E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 20:18:36] [INFO] [ui.settings] Settings saved
+[2026-06-01 20:18:37] [INFO] [actions.system_control] Desktop ditampilkan
+[2026-06-01 20:18:37] [INFO] [ui.app] [GESTURE] Closed Fist → Desktop ditampilkan
+[2026-06-01 20:19:31] [INFO] [actions.mouse_control] Drag dimulai
+[2026-06-01 20:19:45] [INFO] [actions.mouse_control] Drag selesai
+[2026-06-01 20:19:53] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[2026-06-01 20:19:53] [INFO] [ui.app] [GESTURE] Wave Left → Berpindah ke desktop sebelumnya
+[2026-06-01 20:20:00] [INFO] [ui.app] Application closing...
+[2026-06-01 20:20:00] [INFO] [ui.app] Camera loop ended
+[2026-06-01 20:20:00] [INFO] [vision.hand_tracker] HandTracker released
+[2026-06-01 20:20:00] [INFO] [ui.app] Camera stopped
+[2026-06-01 20:20:00] [INFO] [ui.app] Config saved to E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 20:20:00] [INFO] [__main__] Application closed
+[2026-06-01 20:20:00] [INFO] [__main__] ============================================================
+[2026-06-01 20:25:25] [INFO] [__main__] ============================================================
+[2026-06-01 20:25:25] [INFO] [__main__] Gesture Control AI v1.0.0 Starting...
+[2026-06-01 20:25:25] [INFO] [__main__] Python: 3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]
+[2026-06-01 20:25:25] [INFO] [__main__] Platform: win32
+[2026-06-01 20:25:25] [INFO] [__main__] ============================================================
+[2026-06-01 20:25:25] [INFO] [__main__] OpenCV: 4.13.0
+[2026-06-01 20:25:26] [INFO] [__main__] MediaPipe: 0.10.35
+[2026-06-01 20:25:26] [INFO] [__main__] MediaPipe Tasks API: OK
+[2026-06-01 20:25:26] [INFO] [__main__] CustomTkinter loaded
+[2026-06-01 20:25:26] [INFO] [__main__] PyAutoGUI loaded
+[2026-06-01 20:25:26] [INFO] [__main__] Starting GUI...
+[2026-06-01 20:25:26] [INFO] [ui.app] Config loaded from E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 20:25:26] [INFO] [actions.app_launcher] AppLauncher initialized with 6 apps configured
+[2026-06-01 20:25:26] [INFO] [actions.system_control] SystemControl initialized
+[2026-06-01 20:25:26] [INFO] [actions.mouse_control] MouseControl initialized: sensitivity=1.0, smoothing=0.30, screen=1366x768
+[2026-06-01 20:25:26] [INFO] [ui.app] Voice thread started
+[2026-06-01 20:25:26] [INFO] [comtypes.client._code_cache] Imported existing <module 'comtypes.gen' from 'C:\\Users\\ASUS\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+[2026-06-01 20:25:26] [INFO] [comtypes.client._code_cache] Using writeable comtypes cache directory: 'C:\Users\ASUS\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\comtypes\gen'
+[2026-06-01 20:25:27] [INFO] [ui.dashboard] DashboardFrame initialized
+[2026-06-01 20:25:27] [INFO] [ui.gesture_manager] GestureManagerFrame initialized
+[2026-06-01 20:25:28] [INFO] [ui.app_manager] AppManagerFrame initialized
+[2026-06-01 20:25:28] [INFO] [ui.settings] SettingsFrame initialized
+[2026-06-01 20:25:28] [INFO] [ui.app] GestureControlApp initialized
+[2026-06-01 20:25:35] [INFO] [vision.hand_tracker] HandTracker initialized: max_hands=2, det_conf=0.50, track_conf=1.00
+[2026-06-01 20:25:35] [INFO] [vision.gesture_classifier] GestureClassifier initialized
+[2026-06-01 20:25:35] [INFO] [vision.gesture_detector] GestureDetector initialized: stability_frames=10
+[2026-06-01 20:25:35] [INFO] [ui.app] Camera loop started
+[2026-06-01 20:25:35] [INFO] [ui.app] Camera started (index=0)
+[2026-06-01 20:25:39] [INFO] [actions.app_launcher] Attempting to launch: explorer
+[2026-06-01 20:25:39] [INFO] [actions.app_launcher] Explorer berhasil diluncurkan
+[2026-06-01 20:25:39] [INFO] [ui.app] [GESTURE] Open Palm → Explorer berhasil diluncurkan
+[2026-06-01 20:26:13] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 20:26:13] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 20:26:13] [INFO] [ui.app] [GESTURE] thumbs up → Google Chrome berhasil diluncurkan
+[2026-06-01 20:26:23] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[2026-06-01 20:26:23] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[2026-06-01 20:26:23] [INFO] [ui.app] [GESTURE] thumbs up → Google Chrome berhasil diluncurkan
+[2026-06-01 20:26:26] [INFO] [ui.app] Application closing...
+[2026-06-01 20:26:26] [INFO] [ui.app] Camera loop ended
+[2026-06-01 20:26:27] [INFO] [vision.hand_tracker] HandTracker released
+[2026-06-01 20:26:27] [INFO] [ui.app] Camera stopped
+[2026-06-01 20:26:27] [INFO] [ui.app] Config saved to E:\hand tracking\gesture_control_ai\config/gestures.json
+[2026-06-01 20:26:27] [INFO] [__main__] Application closed
+[2026-06-01 20:26:27] [INFO] [__main__] ============================================================
+[20:32:27] [INFO] [vision.hand_tracker] HandTracker initialized: max_hands=2, det_conf=0.50, track_conf=1.00
+[20:32:27] [INFO] [vision.gesture_classifier] GestureClassifier initialized
+[20:32:27] [INFO] [vision.gesture_detector] GestureDetector initialized: stability_frames=10
+[20:32:27] [INFO] [actions.app_launcher] AppLauncher initialized with 6 apps configured
+[20:32:27] [INFO] [actions.system_control] SystemControl initialized
+[20:32:27] [INFO] [actions.mouse_control] MouseControl initialized: sensitivity=1.0, smoothing=0.30, screen=1366x768
+[20:32:27] [ERROR] [actions.volume_control] Failed to init VolumeControl: 'AudioDevice' object has no attribute 'Activate'
+[20:32:28] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:32:28] [INFO] [actions.brightness_control] BrightnessControl initialized: 100%
+[20:32:29] [INFO] [actions.screenshot_control] ScreenshotControl initialized: E:\hand tracking\gesture_control_ai\Screenshots
+[20:32:31] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:32:43] [INFO] [actions.app_launcher] Attempting to launch: explorer
+[20:32:43] [INFO] [actions.app_launcher] Explorer berhasil diluncurkan
+[20:32:47] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:32:48] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:48] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:32:48] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:48] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:49] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:32:50] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:50] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:50] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:50] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:50] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:50] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:50] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:51] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:51] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:52] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:32:53] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:32:54] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:32:54] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:54] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:55] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:55] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:32:56] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:56] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:32:57] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:32:58] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:58] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:58] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:58] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:32:58] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:00] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:00] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:00] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:00] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:00] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:01] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:01] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:02] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:02] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:02] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:02] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:02] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:02] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:03] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:03] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:03] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:03] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:03] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:03] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:03] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:03] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:04] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:04] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:04] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:05] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:06] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:06] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:06] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:06] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:06] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:06] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:06] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:06] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:07] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:07] [ERROR] [actions.mouse_control] Gagal menggerakkan cursor: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[20:33:07] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:09] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:13] [INFO] [actions.app_launcher] Attempting to launch: explorer
+[20:33:13] [INFO] [actions.app_launcher] Explorer berhasil diluncurkan
+[20:33:23] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[20:33:23] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[20:33:29] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:30] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:31] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:32] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:34] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:35] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:38] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:40] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:43] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:44] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:45] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:47] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:50] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:51] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:33:55] [INFO] [actions.app_launcher] Attempting to launch: explorer
+[20:33:55] [INFO] [actions.app_launcher] Explorer berhasil diluncurkan
+[20:34:28] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:34:29] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:34:35] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:34:57] [INFO] [actions.screenshot_control] Screenshot saved: E:\hand tracking\gesture_control_ai\Screenshots\Screenshot_2026-06-01_20-34-57.png
+[20:35:02] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[20:35:02] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[20:35:41] [INFO] [actions.screenshot_control] Screenshot saved: E:\hand tracking\gesture_control_ai\Screenshots\Screenshot_2026-06-01_20-35-41.png
+[20:35:42] [WARNING] [screen_brightness_control.windows] exception parsing edid str for DISPLAY\GJX08BD\4&21fa1b94&1&UID265988_0 - EDIDParseError: parsed EDID returned invalid display name
+[20:35:52] [INFO] [vision.hand_tracker] HandTracker released
+[20:38:55] [INFO] [vision.hand_tracker] HandTracker initialized: max_hands=2, det_conf=0.50, track_conf=1.00
+[20:38:55] [INFO] [vision.gesture_classifier] GestureClassifier initialized
+[20:38:55] [INFO] [vision.gesture_detector] GestureDetector initialized: stability_frames=10
+[20:38:55] [INFO] [actions.app_launcher] AppLauncher initialized with 6 apps configured
+[20:38:55] [INFO] [actions.system_control] SystemControl initialized
+[20:38:55] [INFO] [actions.mouse_control] MouseControl initialized: sensitivity=1.0, smoothing=0.30, screen=1366x768
+[20:38:55] [ERROR] [actions.volume_control] Failed to init VolumeControl: 'AudioDevice' object has no attribute 'Activate'
+[20:38:55] [INFO] [actions.brightness_control] BrightnessControl initialized: 100%
+[20:38:55] [INFO] [actions.screenshot_control] ScreenshotControl initialized: E:\hand tracking\gesture_control_ai\Screenshots
+[20:39:32] [INFO] [actions.screenshot_control] Screenshot saved: E:\hand tracking\gesture_control_ai\Screenshots\Screenshot_2026-06-01_20-39-32.png
+[20:39:54] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[20:39:54] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[20:39:59] [INFO] [actions.app_launcher] Attempting to launch: explorer
+[20:39:59] [INFO] [actions.app_launcher] Explorer berhasil diluncurkan
+[20:40:01] [INFO] [vision.hand_tracker] HandTracker released
+[20:42:19] [INFO] [vision.hand_tracker] HandTracker initialized: max_hands=2, det_conf=0.50, track_conf=1.00
+[20:42:19] [INFO] [vision.gesture_classifier] GestureClassifier initialized
+[20:42:19] [INFO] [vision.gesture_detector] GestureDetector initialized: stability_frames=10
+[20:42:19] [INFO] [actions.app_launcher] AppLauncher initialized with 6 apps configured
+[20:42:19] [INFO] [actions.system_control] SystemControl initialized
+[20:42:19] [INFO] [actions.mouse_control] MouseControl initialized: sensitivity=1.0, smoothing=0.30, screen=1366x768
+[20:42:19] [ERROR] [actions.volume_control] Failed to init VolumeControl: 'AudioDevice' object has no attribute 'Activate'
+[20:42:19] [INFO] [actions.brightness_control] BrightnessControl initialized: 81%
+[20:42:19] [INFO] [actions.screenshot_control] ScreenshotControl initialized: E:\hand tracking\gesture_control_ai\Screenshots
+[20:42:53] [INFO] [vision.hand_tracker] HandTracker released
+[20:45:24] [INFO] [vision.hand_tracker] HandTracker initialized: max_hands=2, det_conf=0.50, track_conf=1.00
+[20:45:24] [INFO] [vision.gesture_classifier] GestureClassifier initialized
+[20:45:24] [INFO] [vision.gesture_detector] GestureDetector initialized: stability_frames=10
+[20:45:24] [INFO] [actions.app_launcher] AppLauncher initialized with 6 apps configured
+[20:45:24] [INFO] [actions.system_control] SystemControl initialized
+[20:45:24] [INFO] [actions.mouse_control] MouseControl initialized: sensitivity=1.0, smoothing=0.30, screen=1366x768
+[20:45:24] [INFO] [actions.volume_control] VolumeControl: pycaw OK (volume=100%)
+[20:45:24] [INFO] [actions.brightness_control] BrightnessControl initialized: 81%
+[20:45:24] [INFO] [actions.screenshot_control] ScreenshotControl initialized: E:\hand tracking\gesture_control_ai\Screenshots
+[20:46:33] [INFO] [actions.system_control] Desktop ditampilkan
+[20:46:39] [INFO] [vision.hand_tracker] HandTracker released
+[20:48:27] [INFO] [vision.hand_tracker] HandTracker initialized: max_hands=2, det_conf=0.50, track_conf=1.00
+[20:48:27] [INFO] [vision.gesture_classifier] GestureClassifier initialized
+[20:48:27] [INFO] [vision.gesture_detector] GestureDetector initialized: stability_frames=10
+[20:48:27] [INFO] [actions.app_launcher] AppLauncher initialized with 6 apps configured
+[20:48:27] [INFO] [actions.system_control] SystemControl initialized
+[20:48:27] [INFO] [actions.mouse_control] MouseControl initialized: sensitivity=1.0, smoothing=0.30, screen=1366x768
+[20:48:27] [INFO] [actions.volume_control] VolumeControl: pycaw OK (volume=100%)
+[20:48:27] [INFO] [actions.brightness_control] BrightnessControl initialized: 81%
+[20:48:27] [INFO] [actions.screenshot_control] ScreenshotControl initialized: E:\hand tracking\gesture_control_ai\Screenshots
+[20:49:07] [INFO] [actions.system_control] Berpindah ke desktop sebelumnya
+[20:49:07] [INFO] [actions.app_launcher] Attempting to launch: explorer
+[20:49:07] [INFO] [actions.app_launcher] Explorer berhasil diluncurkan
+[20:49:35] [INFO] [actions.system_control] Berpindah ke desktop berikutnya
+[20:49:37] [INFO] [actions.app_launcher] Attempting to launch: explorer
+[20:49:37] [INFO] [actions.app_launcher] Explorer berhasil diluncurkan
+[20:49:44] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[20:49:44] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[20:49:53] [INFO] [actions.screenshot_control] Screenshot saved: E:\hand tracking\gesture_control_ai\Screenshots\Screenshot_2026-06-01_20-49-53.png
+[20:50:10] [INFO] [actions.app_launcher] Attempting to launch: chrome
+[20:50:10] [INFO] [actions.app_launcher] Google Chrome berhasil diluncurkan
+[20:50:17] [INFO] [vision.hand_tracker] HandTracker released
